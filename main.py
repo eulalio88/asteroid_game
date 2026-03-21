@@ -18,9 +18,10 @@ def main():
             if event.type == pygame.QUIT:
                 return
         screen.fill("black")
+        
         player.draw(screen)
+        player.update(dt)
         pygame.display.flip()
-
         dt = game_clock.tick(60) / 1000 #limit 60fps
 
     print(f"Starting Asteroids with pygame version: {pygame.version.ver}")
